@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebApp Demo</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #f8f9fa;
+            font-family: Arial, sans-serif;
+        }
+        header {
+            background: #0d6efd;
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 2.8rem;
+            font-weight: bold;
+        }
+        section {
+            padding: 50px 0;
+        }
+        footer {
+            background: #212529;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Bienvenue sur WebApp</h1>
+    <p>Site statique déployé via Docker et Jenkins</p>
+</header>
+
+<section class="container">
+    <div class="row text-center">
+        <h2 class="mb-4">Fonctionnalités</h2>
+
+        <div class="col-md-4 mb-3">
+            <div class="card shadow">
+                <div class="card-body">
+                    <h5 class="card-title">Rapide</h5>
+                    <p class="card-text">Site léger optimisé avec Bootstrap et Nginx.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-3">
+            <div class="card shadow">
+                <div class="card-body">
+                    <h5 class="card-title">CI/CD</h5>
+                    <p class="card-text">Pipeline Jenkins : clone → build → deploy.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-3">
+            <div class="card shadow">
+                <div class="card-body">
+                    <h5 class="card-title">Docker Ready</h5>
+                    <p class="card-text">Déployé automatiquement via un container Docker.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2025 - WebApp Demo
+</footer>
+
+</body>
+</html>
